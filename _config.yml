@@ -7,8 +7,9 @@ place_text: "Nederland, Colorado"
 baseurl: ""
 lang: en-US
 
-# Paste a form endpoint here (e.g. from Formspree) to switch on the RSVP form.
-rsvp_form_action: ""
+# RSVP page: the Google Form to embed, and how tall to make its box (pixels).
+rsvp_google_form: "https://docs.google.com/forms/d/e/1FAIpQLSdg8h3QqL68eChDld-CzSiFsJpM9hQGA0lqiXCCzk41SKjmwg/viewform"
+rsvp_form_height: 1200
 
 # Build settings
 theme: minima

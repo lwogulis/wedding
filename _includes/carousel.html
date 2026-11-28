@@ -1,0 +1,36 @@
+{%- comment -%}
+  A row of photos you can swipe or arrow through. Each photo keeps its own
+  shape: they're all the same height, and the width follows the photo.
+  Separate each photo with "|". File names only (looked up in assets/images/).
+  Leave srcs off to show placeholders.
+
+  Placeholders: {% include carousel.html labels="Photo one|Photo two" %}
+  Real photos:  {% include carousel.html srcs="a.jpg|b.jpg" alts="Us on a hike|Our dog" %}
+{%- endcomment -%}
+{%- assign labels = include.labels | default: "" | split: "|" -%}
+{%- assign srcs = include.srcs | default: "" | split: "|" -%}
+{%- assign alts = include.alts | default: "" | split: "|" -%}
+{%- assign count = labels.size | at_least: srcs.size -%}
+<div class="carousel" data-carousel>
+  <div class="carousel-track" tabindex="0" role="region" aria-label="Photos">
+    {%- for i in (1..count) %}
+    {%- assign n = forloop.index0 %}
+    {%- assign src = srcs[n] %}
+    <figure class="carousel-slide">
+      {%- if src and src != "" %}
+      <img src="{{ "/assets/images/" | append: src | relative_url }}" alt="{{ alts[n] | escape }}" loading="lazy">
+      {%- else %}
+      <div class="photo-placeholder" role="img" aria-label="Photo coming soon">
+        <span>{{ labels[n] | default: "Photo coming soon" | escape }}</span>
+      </div>
+      {%- endif %}
+    </figure>
+    {%- endfor %}
+  </div>
+  <button class="carousel-btn carousel-btn--prev" type="button" aria-label="Previous photo" hidden>
+    <span aria-hidden="true"></span>
+  </button>
+  <button class="carousel-btn carousel-btn--next" type="button" aria-label="Next photo" hidden>
+    <span aria-hidden="true"></span>
+  </button>
+</div>

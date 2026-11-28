@@ -456,14 +456,141 @@ hr {
   box-sizing: border-box;
 }
 
-.photo-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1rem;
-  margin: 1.75rem 0;
+// ---------- Carousel ----------
 
-  .photo {
-    margin: 0;
+$carousel-height: 420px;
+$carousel-height-phone: 280px;
+
+.carousel {
+  position: relative;
+  margin: 1.75rem 0;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none; // swipe or use the arrows instead
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  &:focus-visible {
+    outline-offset: 4px;
+  }
+}
+
+// Photos keep their own shape: each is as tall as the carousel allows, and a
+// photo too wide for the screen shrinks (proportionally) to fit.
+.carousel-track {
+  align-items: center;
+}
+
+.carousel-slide {
+  flex: 0 0 auto;
+  max-width: 100%;
+  margin: 0;
+  scroll-snap-align: center;
+
+  img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: $carousel-height;
+    border-radius: 4px;
+  }
+
+  .photo-placeholder {
+    width: $carousel-height * 4 / 3;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 4px;
+  }
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid $sand-deep;
+  background: rgba($white, 0.92);
+  box-shadow: 0 2px 10px rgba($peacock-dark, 0.15);
+  color: $peacock-dark;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &[hidden] {
+    display: none;
+  }
+
+  // Chevron drawn with two borders.
+  span {
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+  }
+
+  &:hover {
+    background: $white;
+    border-color: $peacock;
+    color: $peacock;
+  }
+
+  &:disabled {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.carousel-btn--prev {
+  left: 0.75rem;
+
+  span {
+    transform: translateX(2px) rotate(135deg);
+  }
+}
+
+.carousel-btn--next {
+  right: 0.75rem;
+
+  span {
+    transform: translateX(-2px) rotate(-45deg);
+  }
+}
+
+@include media-query($on-palm) {
+  .carousel-slide {
+    img {
+      max-height: $carousel-height-phone;
+    }
+
+    .photo-placeholder {
+      width: $carousel-height-phone * 4 / 3;
+    }
+  }
+
+  // Swiping is easier than tapping small arrows on a phone.
+  .carousel-btn {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track {
+    scroll-behavior: auto;
   }
 }
 
@@ -541,105 +668,30 @@ input[type="submit"]:hover,
   color: $white;
 }
 
-button:disabled,
-fieldset:disabled button {
-  background-color: $grey-light;
-  border-color: $grey-light;
-  color: $grey;
-  cursor: not-allowed;
-}
+// ---------- RSVP (embedded Google Form) ----------
 
-// ---------- RSVP form ----------
-
-.rsvp-form {
-  max-width: 520px;
+.form-embed {
+  max-width: 680px;
   margin: 0 auto;
   background: $sand;
   border: 1px solid $sand-deep;
   border-radius: 4px;
-  padding: 2rem;
+  padding: 0.5rem;
 
-  fieldset {
+  iframe {
+    display: block;
+    width: 100%;
     border: 0;
-    margin: 0;
-    padding: 0;
-    min-width: 0;
+    border-radius: 2px;
+    background: $white;
   }
 }
 
-.form-field {
-  margin-bottom: 1.3em;
-}
-
-.form-field > label,
-.form-field > .label {
-  display: block;
-  margin-bottom: 0.4em;
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: $peacock-dark;
-}
-
-.form-field input[type="text"],
-.form-field input[type="email"],
-.form-field input[type="number"],
-.form-field textarea {
-  width: 100%;
-  padding: 0.65em 0.8em;
-  border: 1px solid $grey-light;
-  border-radius: 4px;
-  background-color: $white;
-  font: inherit;
-  color: #3b4245;
-  box-sizing: border-box;
-}
-
-.form-field input:focus,
-.form-field textarea:focus {
-  outline: none;
-  border-color: $peacock;
-  box-shadow: 0 0 0 3px rgba($peacock, 0.15);
-}
-
-.form-field textarea {
-  resize: vertical;
-}
-
-.choice-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem 1.5rem;
-}
-
-.choice {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  cursor: pointer;
-
-  input {
-    accent-color: $peacock;
-  }
-}
-
-.rsvp-form button {
-  width: 100%;
-  margin: 0.5rem 0 0;
-}
-
-.form-note {
-  margin: 1rem 0 0;
+.form-embed-fallback {
+  margin-top: 1rem;
   text-align: center;
-  font-family: $serif;
-  font-style: italic;
-  font-size: 1.15rem;
+  font-size: 0.9rem;
   color: $grey;
-}
-
-fieldset:disabled {
-  opacity: 0.75;
 }
 
 // ---------- 404 ----------

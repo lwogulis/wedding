@@ -1,0 +1,18 @@
+{%- comment -%}
+  Embeds a Google Form.
+  Usage: {% include google-form.html url=site.rsvp_google_form height=site.rsvp_form_height title="RSVP form" %}
+
+  url     the form's normal link (ending in /viewform); "?embedded=true" is added here
+  height  how tall the form box is, in pixels. Google Forms can't resize
+          themselves inside another site, so raise this if the form gets a
+          scrollbar, or lower it if there's empty space at the bottom.
+{%- endcomment -%}
+{%- assign form_url = include.url | split: "?" | first -%}
+{%- if form_url == nil or form_url == "" -%}
+<p class="form-embed-fallback">The form isn't set up yet.</p>
+{%- else -%}
+<div class="form-embed">
+  <iframe src="{{ form_url }}?embedded=true" height="{{ include.height | default: 1200 }}" title="{{ include.title | default: 'Form' | escape }}" loading="lazy">Loading…</iframe>
+</div>
+<p class="form-embed-fallback">Trouble seeing the form? <a href="{{ form_url }}" target="_blank" rel="noopener">Open it in a new tab</a>.</p>
+{%- endif -%}

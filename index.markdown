@@ -11,7 +11,7 @@ title: "Kieran and Linda's Wedding"
 
 {: .muted}
 
-{% include photo-grid.html srcs="sky_pond_together.JPG|ring_mountains.jpg" alts="Kieran and Linda taking a selfie at Sky Pond, Linda giving a thumbs up with her ring on|Linda's hand with her engagement ring, held up against snowy mountains" %}
+{% include carousel.html srcs="lake_of_glass_together.JPG|us_on_horses_with_longs.jpeg|ring_mountains.jpg|shrimps.jpeg|us_lookin_cool.jpeg|kelso_ridge.jpeg|janja_with_us.jpg" alts="" %}
 
 [Wedding details](/details/){: .button .button--outline}
 [RSVP](/rsvp/){: .button}

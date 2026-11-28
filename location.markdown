@@ -19,7 +19,7 @@ Words about the venue will go here.
 Directions and travel notes will go here.
 {: .muted}
 
-{% include photo-grid.html labels="Scenery photo|Scenery photo|Scenery photo" %}
+{% include carousel.html labels="Scenery photo|Scenery photo|Scenery photo" %}
 
 ## Things to do nearby
 

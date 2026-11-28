@@ -16,9 +16,6 @@ subnav:
     anchor: about-the-location
 ---
 
-Everything you need to know for the weekend.
-{: .lede}
-
 [Ceremony](#ceremony) · [Reception](#reception) · [Lodging](#lodging) · [Dress & Vibe](#dress--vibe) · [About the Location](#about-the-location)
 {: .jump-links}
 
@@ -35,7 +32,7 @@ Light appetizers and non-alcoholic drinks will be served.
 * Plan to walk a short distance uphill on uneven ground, from the cars to the ceremony area.
 * Individuals who need assistance getting between the cars and the tents: please let us know, and we will arrange for a short shuttle ride!
 
-{% include photo.html label="Ceremony spot photo" %}
+{% include carousel.html srcs="ranch1.jpeg|ranch2.jpeg|ranch3.jpeg|ranch4.jpeg|ranch5.jpeg" alts="" %}
 
 ## Reception
 
@@ -47,19 +44,21 @@ We've reserved a block of rooms at the Boulder Creek Lodge.
 
 The Boulder Creek Lodge is an approximately 2min walk from the reception venue (if we do Black Forest)
 
-{% include photo.html label="Lodging photo" %}
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3058.1233418504744!2d-105.51226492330493!3d39.960994971516755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x876bc6ce3c6b16d9%3A0x94cba26cc478318d!2sBoulder%20Creek%20Lodge!5e0!3m2!1sen!2sus!4v1795832503267!5m2!1sen!2sus" width="750" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
 ## Dress & Vibe
 
 Due to the rustic nature of the ceremony location, we *strongly recommend against wearing heels*.
+We also recommend bringing a warm winter coat and shoes; there may be snow on the ground.
 
 Aside from that, we have essentially no dress code other than: please don't wear anything offensive or derogatory.
 
-The wedding party will be wearing semi-traditional attire, with accommodations for the outdoor winter setting;
+The wedding party will be wearing traditional and semi-traditional attire, with accommodations for the outdoor winter setting;
 attendees are welcome to dress in traditional formal attire, but it is certainly not required or expected.
 
-{% include photo-grid.html labels="Inspiration photo|Inspiration photo" %}
+{% include carousel.html labels="Inspiration photo|Inspiration photo" %}
 
 ## About the Location
 
-Nederland, CO rocks
+Nederland, CO is where Kieran and Linda have made their home.
+They purchased a house just north of Barker Reservoir in September 2025, where they now reside with their 3 cats, 13 chickens, and one soon-to-be puppy.
