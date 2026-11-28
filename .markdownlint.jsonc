@@ -1,0 +1,7 @@
+{
+  // Pages are prose: one paragraph per line, so line length doesn't apply.
+  "MD013": false,
+  // A Jekyll front-matter `title` sets the browser tab title; it isn't
+  // rendered as a heading on every layout (e.g. the home page).
+  "MD025": { "front_matter_title": "" }
+}

@@ -9,7 +9,85 @@ $footer-links:      #{{ site.data.colors.footer_links }};
 $accent:            #{{ site.data.colors.heading_and_border_accents }};
 $button-hover:      #{{ site.data.colors.button_hover }};
 
+// Feed the palette into minima so its own rules use it.
+$background-color: $main-background;
+$text-color:       $dark-text;
+$brand-color:      $links;
+$content-width:    900px;
+
 @import "minima";
+
+// ---------- Base ----------
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  background-color: $main-background;
+  color: $dark-text;
+}
+
+img, svg {
+  max-width: 100%;
+  height: auto;
+}
+
+a,
+a:visited {
+  color: $links;
+}
+
+a:hover {
+  color: $header-and-footer;
+}
+
+:focus-visible {
+  outline: 3px solid $accent;
+  outline-offset: 2px;
+}
+
+h1, h2, h3 {
+  color: $accent;
+}
+
+hr {
+  border: 0;
+  border-bottom: 3px solid $accent;
+  margin: 2rem 0;
+}
+
+// ---------- Header ----------
+
+.site-header {
+  background-color: $header-and-footer;
+  border-top: 0;
+  border-bottom: 3px solid $accent;
+}
+
+.site-title,
+.site-title:visited {
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  min-height: 56px;
+
+  img {
+    display: block;
+    width: 300px;
+    max-width: 60vw;
+    height: auto;
+  }
+}
+
+.site-header .site-nav .page-link {
+  color: $main-background;
+
+  &[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
 
 @include media-query($on-palm) {
   .site-nav {
@@ -26,67 +104,189 @@ $button-hover:      #{{ site.data.colors.button_hover }};
   }
 }
 
-html {
-    scrollbar-gutter: stable;
-}
+// ---------- Footer ----------
 
-body {
-    background-color: $main-background;
-    color: $dark-text;
-}
+.site-footer {
+  background-color: $header-and-footer;
+  border-top: 0;
+  color: $footer-links;
 
-a, a:visited {
-    color: $links;
-}
-
-.site-header, .site-footer {
-    background-color: $header-and-footer;
-}
-
-.site-header .site-title,
-.site-header .site-nav .page-link {
-    color: $main-background;
-}
-
-.footer-heading {
-    color: $main-background;
-}
-.site-footer a a:visited {
+  a,
+  a:visited {
     color: $footer-links;
-}
-.site-footer a:hover {
-    color: $footer-links;
+  }
+
+  a:hover {
+    color: $main-background;
     text-decoration: underline;
+  }
+
+  p {
+    margin: 0 0 0.5em;
+  }
 }
 
-a {
-    color: $links;
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem 2rem;
 }
 
-a:hover {
-    color: $header-and-footer;
+.footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  .footer-logo img {
+    display: block;
+    width: 100px;
+    height: 100px;
+  }
 }
 
-h1, h2, h3 {
-    color: $accent;
+.footer-name {
+  color: $main-background;
+  font-weight: 600;
 }
 
-button, input[type="submit"] {
-    background-color: $accent;
-    color: $main-background;
-    border: none;
-    padding: 0.6em 1.2em;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 1em;
+.footer-badges {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  img {
+    display: block;
+    height: 64px;
+    width: auto;
+  }
 }
 
-button:hover, input[type="submit"]:hover {
-    background-color: $button-hover;
+// ---------- Content helpers ----------
+
+// Keep floated images inside the page body.
+.page-content .wrapper {
+  display: flow-root;
 }
 
-hr, .site-header {
-    border-bottom: 3px solid $accent;
+// A page's own top heading (e.g. the home page) matches the layout's titles.
+.page-content .wrapper > h1:first-child {
+  @extend .post-title;
+}
+
+.hero {
+  display: block;
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+}
+
+.float-right,
+.float-left {
+  width: 25%;
+  max-width: 220px;
+  margin-bottom: 0.75rem;
+}
+
+.float-right {
+  float: right;
+  margin-left: 1.25rem;
+}
+
+.float-left {
+  float: left;
+  margin-right: 1.25rem;
+}
+
+.photo {
+  border-radius: 6px;
+}
+
+.lede {
+  font-size: 1.1em;
+}
+
+.services-list {
+  columns: 2 220px;
+  column-gap: 2rem;
+  margin: 0.5em 0 1.5em 1.25em;
+
+  li {
+    break-inside: avoid;
+  }
+}
+
+.banner {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  margin: 2rem 0 0.75rem;
+
+  h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    margin: 0;
+  }
+
+  img {
+    flex: 1;
+    min-width: 0;
+    max-width: 70%;
+    margin-left: auto;
+  }
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+
+  img {
+    width: 20%;
+    min-width: 90px;
+  }
+}
+
+@include media-query($on-palm) {
+  .float-right,
+  .float-left {
+    width: 35%;
+  }
+}
+
+// ---------- Buttons & forms ----------
+
+button,
+input[type="submit"],
+.button {
+  display: inline-block;
+  background-color: $accent;
+  color: $main-background;
+  border: none;
+  padding: 0.6em 1.2em;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  text-decoration: none;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.button:hover {
+  background-color: $button-hover;
+  color: $main-background;
+}
+
+.button:visited {
+  color: $main-background;
 }
 
 form {
@@ -111,8 +311,7 @@ form {
   border: 1px solid rgba($accent, 0.4);
   border-radius: 4px;
   background-color: #fff;
-  font-family: inherit;
-  font-size: 1em;
+  font: inherit;
   color: $dark-text;
   box-sizing: border-box;
 }
@@ -129,9 +328,11 @@ form {
   min-height: 120px;
 }
 
+// ---------- Gallery ----------
+
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 1.5em;
 }
 
@@ -140,8 +341,8 @@ form {
 }
 
 .gallery-item img {
-  width: 100%;
   display: block;
+  width: 100%;
   border-radius: 4px;
 }
 
@@ -151,18 +352,21 @@ form {
   color: rgba($dark-text, 0.75);
 }
 
-img, svg { max-width: 100%; height: auto; }
+// ---------- 404 ----------
 
-.site-title::before {
-  content: "";
-  display: inline-block;
-  background-image: url("{{ '/assets/images/logos-branding/siteheader.png' }}");
-  background-size: contain;
-  background-repeat: no-repeat;
-  width: 300px;
-  height: 50px;
-  margin-right: 8px;
-  vertical-align: middle;
-  position: relative;
-  top: 2px;
+.not-found {
+  max-width: 600px;
+  margin: 10px auto;
+  text-align: center;
+
+  h1 {
+    margin: 30px 0;
+    font-size: 4em;
+    line-height: 1;
+    letter-spacing: -1px;
+  }
+
+  img {
+    width: 300px;
+  }
 }

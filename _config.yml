@@ -1,15 +1,12 @@
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
+# Site settings, available in templates as {{ site.title }}, {{ site.email }}, etc.
 
-title: ""
+title: "TLC Ned"
 email: kieran@tlcned.com
 description: TLC Ned
 baseurl: ""
 url: "https://tlcned.com"
 github_username: tlc-ned
+lang: en-US
 
 # Build settings
 theme: minima
@@ -19,8 +16,19 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-github-metadata
+
 header_pages:
   - services.markdown
   - contactus.markdown
   - about.markdown
   - gallery.markdown
+
+# The minima theme's Sass uses older syntax; hide those warnings from the build log.
+sass:
+  quiet_deps: true
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
