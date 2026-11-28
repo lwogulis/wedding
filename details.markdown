@@ -53,7 +53,7 @@ The wedding party will be wearing traditional and semi-traditional attire, with 
 Attendees are encouraged to wear elevated casual attire, such as collared shirts and cozy cocktail dresses, under and/or over practical winter layers.
 The reception will be held indoors following a break after the ceremony. Attendees are encouraged to remove layers in preparation for the indoor setting.
 
-{% include carousel.html labels="" %}
+{% include carousel.html labels="vibe pics" %}
 
 ## About the Location
 
