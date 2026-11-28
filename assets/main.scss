@@ -1,0 +1,168 @@
+---
+---
+
+$main-background:   #{{ site.data.colors.main_background }};
+$dark-text:         #{{ site.data.colors.dark_text }};
+$header-and-footer: #{{ site.data.colors.header_and_footer }};
+$links:             #{{ site.data.colors.links }};
+$footer-links:      #{{ site.data.colors.footer_links }};
+$accent:            #{{ site.data.colors.heading_and_border_accents }};
+$button-hover:      #{{ site.data.colors.button_hover }};
+
+@import "minima";
+
+@include media-query($on-palm) {
+  .site-nav {
+    background-color: $header-and-footer;
+    border-color: $accent;
+
+    .page-link {
+      color: $main-background;
+    }
+  }
+
+  .site-nav .menu-icon > svg path {
+    fill: $main-background;
+  }
+}
+
+html {
+    scrollbar-gutter: stable;
+}
+
+body {
+    background-color: $main-background;
+    color: $dark-text;
+}
+
+a, a:visited {
+    color: $links;
+}
+
+.site-header, .site-footer {
+    background-color: $header-and-footer;
+}
+
+.site-header .site-title,
+.site-header .site-nav .page-link {
+    color: $main-background;
+}
+
+.footer-heading {
+    color: $main-background;
+}
+.site-footer a a:visited {
+    color: $footer-links;
+}
+.site-footer a:hover {
+    color: $footer-links;
+    text-decoration: underline;
+}
+
+a {
+    color: $links;
+}
+
+a:hover {
+    color: $header-and-footer;
+}
+
+h1, h2, h3 {
+    color: $accent;
+}
+
+button, input[type="submit"] {
+    background-color: $accent;
+    color: $main-background;
+    border: none;
+    padding: 0.6em 1.2em;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: $button-hover;
+}
+
+hr, .site-header {
+    border-bottom: 3px solid $accent;
+}
+
+form {
+  max-width: 500px;
+}
+
+.form-field {
+  margin-bottom: 1.2em;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 0.35em;
+  font-weight: 600;
+  color: $dark-text;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 0.6em 0.75em;
+  border: 1px solid rgba($accent, 0.4);
+  border-radius: 4px;
+  background-color: #fff;
+  font-family: inherit;
+  font-size: 1em;
+  color: $dark-text;
+  box-sizing: border-box;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: $accent;
+  box-shadow: 0 0 0 3px rgba($accent, 0.15);
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5em;
+}
+
+.gallery-item {
+  margin: 0;
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+}
+
+.gallery-item figcaption {
+  margin-top: 0.5em;
+  font-size: 0.9em;
+  color: rgba($dark-text, 0.75);
+}
+
+img, svg { max-width: 100%; height: auto; }
+
+.site-title::before {
+  content: "";
+  display: inline-block;
+  background-image: url("{{ '/assets/images/logos-branding/siteheader.png' }}");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 50px;
+  margin-right: 8px;
+  vertical-align: middle;
+  position: relative;
+  top: 2px;
+}
