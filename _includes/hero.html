@@ -1,0 +1,11 @@
+{%- comment -%}
+  Home page banner: names, date, place, and a button to RSVP.
+  Usage: {% include hero.html %}
+{%- endcomment -%}
+<section class="hero">
+  <p class="hero-eyebrow">Together with their families</p>
+  <h1 class="hero-names">{{ site.couple | escape }}</h1>
+  <div class="divider" aria-hidden="true"><span></span></div>
+  <p class="hero-meta">{{ site.date_text | escape }}<br>{{ site.place_text | escape }}</p>
+  <a class="button" href="{{ "/rsvp/" | relative_url }}">RSVP</a>
+</section>

@@ -1,21 +1,6 @@
-<footer class="site-footer h-card">
-  <data class="u-url" value="{{ "/" | relative_url }}"></data>
-  <div class="wrapper footer-grid">
-    <div class="footer-contact">
-      <a href="{{ "/" | relative_url }}" class="footer-logo">
-        <img src="{{ "/assets/images/logos-branding/main_logo_circle.png" | relative_url }}" alt="Trees Land Critters, LLC" width="100" height="100" loading="lazy">
-      </a>
-      <div>
-        <p class="footer-name p-name">Trees Land Critters, LLC</p>
-        <p><i>dba</i> TLC Ned<br>Nederland, CO</p>
-        <p><a class="p-tel" href="tel:+17207307971">(720) 730-7971</a></p>
-      </div>
-    </div>
-
-    <ul class="footer-badges">
-      <li><a href="https://www.tcia.org/TCIA/Directories/TreeCareCompanyProfile.aspx?ID=299849" target="_blank" rel="noopener"><img src="{{ "/assets/images/logos-branding/tcia_member.jpg" | relative_url }}" alt="Member, Tree Care Industry Association" loading="lazy"></a></li>
-      <li><a href="https://certificates.isa-arbor.com/300b481f-1562-465b-9422-59e6dc8b66df" target="_blank" rel="noopener"><img src="{{ "/assets/images/logos-branding/certarbo.png" | relative_url }}" alt="ISA Certified Arborist" loading="lazy"></a></li>
-      <li><a href="https://certificates.isa-arbor.com/2828f74f-c0bc-40a4-85e2-b1a49e6b5619" target="_blank" rel="noopener"><img src="{{ "/assets/images/logos-branding/utilspec.png" | relative_url }}" alt="ISA Certified Utility Specialist" loading="lazy"></a></li>
-    </ul>
+<footer class="site-footer">
+  <div class="wrapper">
+    <p class="footer-names">{{ site.couple | escape }}</p>
+    <p class="footer-meta">{{ site.date_text | escape }} &middot; {{ site.place_text | escape }}</p>
   </div>
 </footer>

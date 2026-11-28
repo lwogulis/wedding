@@ -1,0 +1,26 @@
+{%- comment -%}
+  A photo, or a soft placeholder block until the photo is ready.
+
+  Placeholder:  {% include photo.html label="Photo of us" %}
+  Real photo:   {% include photo.html src="us.jpg" alt="Kieran and Linda on a hike" %}
+
+  Options:
+    src      file name inside assets/images/ (leave off to show a placeholder)
+    alt      description of the photo, for screen readers
+    label    text shown on the placeholder
+    caption  optional caption under the photo
+    shape    "wide" (default), "tall", or "square"
+{%- endcomment -%}
+{%- assign shape = include.shape | default: "wide" -%}
+<figure class="photo photo--{{ shape }}">
+  {%- if include.src %}
+  <img src="{{ "/assets/images/" | append: include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy">
+  {%- else %}
+  <div class="photo-placeholder" role="img" aria-label="Photo coming soon">
+    <span>{{ include.label | default: "Photo coming soon" | escape }}</span>
+  </div>
+  {%- endif %}
+  {%- if include.caption %}
+  <figcaption>{{ include.caption }}</figcaption>
+  {%- endif %}
+</figure>

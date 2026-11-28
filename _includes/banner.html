@@ -1,8 +1,0 @@
-{%- comment -%}
-  Section heading with an illustrated banner beside it.
-  Usage: {% include banner.html title="TREES" image="treebanner.svg" %}
-{%- endcomment -%}
-<div class="banner">
-  <h2>{{ include.title }}</h2>
-  <img src="{{ "/assets/images/vector-icons/" | append: include.image | relative_url }}" alt="" aria-hidden="true">
-</div>

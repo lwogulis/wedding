@@ -1,9 +1,9 @@
 {
-  "main_background": "f7f4ee",
-  "dark_text": "2c2a26",
-  "header_and_footer": "2d3b2d",
-  "links": "4a6b4a",
-  "footer_links": "B8D1B0",
-  "heading_and_border_accents": "8b6f47",
-  "button_hover": "6f5837"
+  "peacock": "0f5257",
+  "peacock_dark": "0a3a3d",
+  "grey": "6b7378",
+  "grey_light": "dfe2e3",
+  "white": "ffffff",
+  "sand": "f5f0e9",
+  "sand_deep": "ddd2c2"
 }

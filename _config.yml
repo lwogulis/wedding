@@ -1,27 +1,25 @@
-# Site settings, available in templates as {{ site.title }}, {{ site.email }}, etc.
+# Site settings, available in templates as {{ site.title }}, {{ site.couple }}, etc.
 
-title: "TLC Ned"
-email: kieran@tlcned.com
-description: TLC Ned
+title: "Kieran and Linda's Wedding"
+couple: "Kieran & Linda"
+date_text: "Date to come"
+place_text: "Place to come"
 baseurl: ""
-url: "https://tlcned.com"
-github_username: tlc-ned
 lang: en-US
+
+# Paste a form endpoint here (e.g. from Formspree) to switch on the RSVP form.
+rsvp_form_action: ""
 
 # Build settings
 theme: minima
 plugins:
-  - jekyll-feed
-  - jekyll-titles-from-headings
   - jekyll-seo-tag
   - jekyll-sitemap
-  - jekyll-github-metadata
 
 header_pages:
-  - services.markdown
-  - contactus.markdown
-  - about.markdown
-  - gallery.markdown
+  - details.markdown
+  - rsvp.markdown
+  - location.markdown
 
 # The minima theme's Sass uses older syntax; hide those warnings from the build log.
 sass:
