@@ -140,6 +140,131 @@ hr {
   }
 }
 
+// ---------- Dropdown sub-menu ----------
+
+.nav-item {
+  position: relative;
+  display: inline-block;
+
+  &:not(:last-child) {
+    margin-right: 20px;
+  }
+
+  > .page-link {
+    margin-right: 0;
+  }
+}
+
+// Small down-chevron after a menu item that has a dropdown.
+.has-subnav > .page-link::after {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin-left: 0.5em;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: translateY(-3px) rotate(45deg);
+}
+
+.subnav {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  min-width: 190px;
+  padding: 0.5rem 0;
+  background: $white;
+  border: 1px solid $sand-deep;
+  border-top: 2px solid $peacock;
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 8px 20px rgba($peacock-dark, 0.12);
+  line-height: 1.4;
+  text-align: left;
+}
+
+// Open on mouse hover, or when tabbing into it with the keyboard.
+.has-subnav:hover .subnav,
+.has-subnav:focus-within .subnav {
+  display: block;
+}
+
+.subnav-link,
+.subnav-link:visited {
+  display: block;
+  padding: 0.55rem 1.25rem;
+  color: $peacock-dark;
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.subnav-link:hover,
+.subnav-link:focus-visible {
+  background: $sand;
+  color: $peacock;
+  text-decoration: none;
+}
+
+// On a page that lives in a dropdown, highlight its parent tab and the item.
+.site-header .site-nav .has-subnav.is-active > .page-link {
+  color: $sand-deep;
+  border-bottom: 1px solid $sand-deep;
+}
+
+.subnav-link[aria-current="page"] {
+  background: $sand;
+  font-weight: 700;
+}
+
+// Phone menu: show the sub-items as an indented list under "Details".
+@include media-query($on-palm) {
+  .nav-item {
+    display: block;
+
+    &:not(:last-child) {
+      margin-right: 0;
+    }
+  }
+
+  .has-subnav > .page-link::after {
+    display: none;
+  }
+
+  .subnav,
+  .has-subnav:hover .subnav,
+  .has-subnav:focus-within .subnav {
+    display: block;
+    position: static;
+    transform: none;
+    min-width: 0;
+    padding: 0 0 0.25rem;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    text-align: right;
+  }
+
+  .subnav-link,
+  .subnav-link:visited {
+    padding: 4px 10px 4px 20px;
+    color: rgba($white, 0.75);
+    font-size: 0.75rem;
+  }
+
+  .subnav-link:hover,
+  .subnav-link:focus-visible,
+  .subnav-link[aria-current="page"] {
+    background: transparent;
+    color: $white;
+  }
+}
+
 // ---------- Page title ----------
 
 .post-header {
@@ -300,6 +425,13 @@ hr {
 .photo--wide .photo-placeholder   { aspect-ratio: 16 / 9; }
 .photo--tall img,
 .photo--tall .photo-placeholder   { aspect-ratio: 3 / 4; }
+
+// Portrait photos would fill the whole screen at full width.
+.photo--tall {
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+}
 .photo--square img,
 .photo--square .photo-placeholder { aspect-ratio: 1 / 1; }
 

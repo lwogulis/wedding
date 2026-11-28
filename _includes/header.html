@@ -19,7 +19,26 @@
           {%- for path in page_paths -%}
             {%- assign my_page = site.pages | where: "path", path | first -%}
             {%- if my_page.title -%}
-            <a class="page-link"{% if page.url == my_page.url %} aria-current="page"{% endif %} href="{{ my_page.url | relative_url }}">{{ my_page.nav_title | default: my_page.title | escape }}</a>
+              {%- capture link -%}
+              <a class="page-link"{% if page.url == my_page.url %} aria-current="page"{% endif %} href="{{ my_page.url | relative_url }}">{{ my_page.nav_title | default: my_page.title | escape }}</a>
+              {%- endcapture -%}
+              {%- if my_page.subnav -%}
+              {%- assign sub_urls = my_page.subnav | map: "url" -%}
+              <div class="nav-item has-subnav{% if sub_urls contains page.url %} is-active{% endif %}">
+                {{ link }}
+                <div class="subnav">
+                  {%- for item in my_page.subnav %}
+                  {%- if item.url %}
+                  <a class="subnav-link"{% if page.url == item.url %} aria-current="page"{% endif %} href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+                  {%- else %}
+                  <a class="subnav-link" href="{{ my_page.url | relative_url }}#{{ item.anchor }}">{{ item.title | escape }}</a>
+                  {%- endif %}
+                  {%- endfor %}
+                </div>
+              </div>
+              {%- else -%}
+              {{ link }}
+              {%- endif -%}
             {%- endif -%}
           {%- endfor -%}
         </div>

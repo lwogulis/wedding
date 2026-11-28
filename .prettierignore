@@ -1,0 +1,6 @@
+# Jekyll templates mix Liquid tags into HTML; Prettier reflows them and breaks
+# the {% ... %} tags and comments. Leave these to be formatted by hand.
+_includes/
+_layouts/
+404.html
+_site/

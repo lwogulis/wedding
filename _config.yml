@@ -2,8 +2,8 @@
 
 title: "Kieran and Linda's Wedding"
 couple: "Kieran & Linda"
-date_text: "Date to come"
-place_text: "Place to come"
+date_text: "March 11, 2028"
+place_text: "Nederland, Colorado"
 baseurl: ""
 lang: en-US
 
@@ -19,7 +19,7 @@ plugins:
 header_pages:
   - details.markdown
   - rsvp.markdown
-  - location.markdown
+# location.markdown is in the Details dropdown (see subnav in details.markdown).
 
 # The minima theme's Sass uses older syntax; hide those warnings from the build log.
 sass:

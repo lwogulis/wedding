@@ -15,8 +15,8 @@
     <div class="form-field">
       <span class="label">Will you be there?</span>
       <div class="choice-row">
-        <label class="choice"><input type="radio" name="attending" value="yes" required> Joyfully accepts</label>
-        <label class="choice"><input type="radio" name="attending" value="no"> Regretfully declines</label>
+        <label class="choice"><input type="radio" name="attending" value="yes" required> Yes</label>
+        <label class="choice"><input type="radio" name="attending" value="no"> No</label>
       </div>
     </div>
     <div class="form-field">
@@ -30,6 +30,6 @@
     <button type="submit">Send RSVP</button>
   </fieldset>
   {%- if site.rsvp_form_action == "" %}
-  <p class="form-note">RSVPs open soon.</p>
+  <p class="form-note">RSVPs open by March 2028.</p>
   {%- endif %}
 </form>
