@@ -1,0 +1,43 @@
+---
+layout: page
+title: Bridal Party Details
+permalink: /bridal-party/
+---
+**This page is intended to inform members of the bridal party; all other attendees can ignore it.**
+
+## Attire
+
+We expect the bridal party to wear fancy-feeling outfits on theme with the attached [mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64), while maintaining enough warmth to tolerate a Colorado mountain winter. We understand that this is a big ask, so we will be providing (for keeps) large puffy coats for the bridesmaids and groomsmen. We will be reaching out to everyone about sizing once we settle on a coat.
+
+## Bachelor/Bachelorette Party
+
+We plan to do a combined bachelor/bachelorette party, likely held somewhere down in Boulder, on **Thursday, March 9, 2028**.
+If you cannot attend the bachelor(ette) party, that's perfectly fine; we'd love to have everyone, but understand the time investment required to arrive early.
+
+Kieran and Linda will guide the plans for the evening.
+Details to come!
+
+## Rehearsal Dinner
+
+Details to come! We will likely do this on **Friday, March 10, 2028**.
+
+## The Day Of
+
+### The Ceremony
+
+Details to come; we will likely meet at the ceremony address sometime prior to the ceremony start.
+
+### Between the Ceremony and Reception
+
+We would love to take some pictures with the bridal party, outdoors, with our local snowy mountains in the background!
+
+We will plan to all drive to a trailhead located between the ceremony and reception and take a short (<1 mile) hike to a panoramic view of the local peaks.
+
+Remember to **dress warm**!! While it is mid-afternoon, we will be without heaters on a semi-exposed ridge for this portion of the day, so please plan accordingly weather-wise.
+
+### The Reception
+
+After pictures, we will make our way to our lodging for a wardrobe change, then on to the reception location (TBD; somewhere in Nederland), which will be indoors.
+
+The bridal parties and bridge/groom will have a formal entrance to the reception, which we will practice at the rehearsal dinner.
+We request that our maid of honor and best maid have small speeches prepared; aside from this, we do not expect anything in particular of anyone at the reception aside from making the party a fun time!

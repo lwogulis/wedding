@@ -506,7 +506,7 @@ $carousel-height-phone: 280px;
   }
 
   .photo-placeholder {
-    width: $carousel-height * 4 / 3;
+    width: calc(#{$carousel-height} * 4 / 3);
     max-width: 100%;
     aspect-ratio: 4 / 3;
     border-radius: 4px;
@@ -577,7 +577,7 @@ $carousel-height-phone: 280px;
     }
 
     .photo-placeholder {
-      width: $carousel-height-phone * 4 / 3;
+      width: calc(#{$carousel-height-phone} * 4 / 3);
     }
   }
 

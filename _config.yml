@@ -19,8 +19,9 @@ plugins:
 
 header_pages:
   - details.markdown
+  - bridal_party.markdown
+  - registry.markdown
   - rsvp.markdown
-# location.markdown is in the Details dropdown (see subnav in details.markdown).
 
 # The minima theme's Sass uses older syntax; hide those warnings from the build log.
 sass:
