@@ -56,6 +56,8 @@ The reception will be held indoors following a break after the ceremony. Attende
 
 We want to emphasize that we care much more about your comfort than your style :)
 
+While we love our friends' and families' children, this is an adults-only event.
+
 ## About the Location
 
 Nederland, CO is a small town where Kieran and Linda have made their home, in the mountains outside of Boulder.
