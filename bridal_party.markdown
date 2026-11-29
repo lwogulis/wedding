@@ -12,7 +12,7 @@ We expect the bridal party to wear fancy-feeling outfits on theme with the attac
 ## Bachelor/Bachelorette Party
 
 We plan to do a combined bachelor/bachelorette party, likely held somewhere down in Boulder, on **Thursday, March 9, 2028**.
-If you cannot attend the bachelor(ette) party, that's perfectly fine; we'd love to have everyone, but understand the time investment required to arrive early.
+If you cannot attend the bachelor(ette) party, that's perfectly fine; we'd love to have everyone, but understand the time investment required to arrive early. Bridal party +1s are invited to the bachelor(ette) party!
 
 Kieran and Linda will guide the plans for the evening.
 Details to come!
