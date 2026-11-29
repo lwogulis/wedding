@@ -54,7 +54,6 @@ Attendees are encouraged to wear elevated casual attire, such as collared shirts
 
 The reception will be held indoors following a break after the ceremony. Attendees are encouraged to remove layers in preparation for the indoor setting.
 
-If you would like more direction or examples of appropriate outfits, feel free to check out our [inspiration board here](https://docs.google.com/document/d/1_Lm7KdnpugIZ37RtHigvxLIc8Z3bejCENRHKsfNeT88/edit?tab=t.0){: target="_blank" rel="noopener"}!
 We want to emphasize that we care much more about your comfort than your style :)
 
 ## About the Location
