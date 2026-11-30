@@ -15,7 +15,7 @@ rsvp_form_height: 1200
 theme: minima
 plugins:
   - jekyll-seo-tag
-  - jekyll-sitemap
+# No jekyll-sitemap: the site asks search engines not to list it (see head.html).
 
 header_pages:
   - details.markdown

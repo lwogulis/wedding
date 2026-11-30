@@ -11,7 +11,7 @@ title: "Kieran and Linda's Wedding"
 
 {: .muted}
 
-{% include carousel.html srcs="lake_of_glass_together.JPG|us_on_horses_with_longs.jpeg|ring_mountains.jpg|shrimps.jpeg|us_lookin_cool.jpeg|kelso_ridge.jpeg|janja_with_us.jpg" alts="" %}
+{% include carousel.html srcs="lake_of_glass_together.JPG|us_on_mt_lady_washington.jpeg|us_lookin_cool.jpeg|us_on_horses_with_longs.jpeg|us_on_hallett.jpeg|shrimps.jpeg|kelso_ridge.jpeg|janja_with_us.jpg|us_at_rogers_pass_lake.jpeg|us_on_the_lumps.jpeg" alts="" %}
 
 [Wedding details](/details/){: .button .button--outline}
 [RSVP](/rsvp/){: .button}
