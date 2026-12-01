@@ -7,6 +7,8 @@ permalink: /bridal-party/
 
 ## Attire
 
+Please don't hesitate to reach out if you have any questions or want to run an outfit by us!
+
 ### For the ceremony
 
 We will be providing (for keeps) large puffy coats for the bridesmaids and groomsmen. We will be reaching out to everyone about sizing once we settle on a coat.
