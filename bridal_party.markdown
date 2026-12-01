@@ -31,7 +31,7 @@ Details to come!
 
 ## Rehearsal Dinner
 
-Details to come! We will likely do this on **Friday, March 10, 2028**.
+Details to come; we will likely do this on **Friday, March 10, 2028**.
 
 ## The Day Of
 
