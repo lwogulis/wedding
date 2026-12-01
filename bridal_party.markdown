@@ -7,7 +7,17 @@ permalink: /bridal-party/
 
 ## Attire
 
-We expect the bridal party to wear fancy-feeling outfits on theme with the attached [mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64), while maintaining enough warmth to tolerate a Colorado mountain winter. We understand that this is a big ask, so we will be providing (for keeps) large puffy coats for the bridesmaids and groomsmen. We will be reaching out to everyone about sizing once we settle on a coat.
+### For the ceremony
+
+We will be providing (for keeps) large puffy coats for the bridesmaids and groomsmen. We will be reaching out to everyone about sizing once we settle on a coat.
+
+We expect that everyone will want to wear their provided large coats for warmth, as the bridal party will be standing just outside of the heated tent area. Because of this, we do not have any other expectations around dress *at the ceremony* - please just dress very warm, with whatever clothes you already own! We would prefer neutrals for pieces of clothing that will show; clothing like ski pants, snow boots, and mittens are encouraged.
+
+If it helps: Kieran and Linda will be wearing semi-matching green coats; Linda will have a traditional white wedding dress under her coat. Bridal party coats will be neutrals (likely black).
+
+### For the reception
+
+We expect the bridal party to wear fancy-feeling outfits on theme with the attached **[mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64){: target="_blank" rel="noopener"}**. Images on the mood board are *not* comprehensive or strict in their style guidance; we mostly care that you follow the general color scheme and do something fun, festive, and/or fancy.
 
 ## Bachelor/Bachelorette Party
 
@@ -33,7 +43,7 @@ We would love to take some pictures with the bridal party, outdoors, with our lo
 
 We will plan to all drive to a trailhead located between the ceremony and reception and take a short (<1 mile) hike to a panoramic view of the local peaks.
 
-Remember to **dress warm**!! While it is mid-afternoon, we will be without heaters on a semi-exposed ridge for this portion of the day, so please plan accordingly weather-wise.
+Remember to **dress warm**!! While it is mid-afternoon, we will be without heaters on a semi-exposed ridge for this portion of the day, so please plan accordingly weather-wise. We assume most will simply wear what they did to the ceremony.
 
 ### The Reception
 

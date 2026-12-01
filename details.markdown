@@ -44,23 +44,25 @@ We will recommend a location when the time gets closer.
 
 ## Dress & Vibe
 
-Due to the rustic, natural setting of the ceremony location, we **strongly recommend against wearing heels to the ceremony**.
-We also recommend bringing a warm winter coat and boots; there may be snow on the ground.
+We want to emphasize that we care much more about your comfort than your style :) so, please prioritize being warm for the ceremony above all else.
 
-The wedding party will be wearing traditional and semi-traditional Western wedding attire, with accommodations for the outdoor winter setting.
-See the [bridal party mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64/edit?usp=sharing){: target="_blank" rel="noopener"} for a sense of what the bridal party will be wearing!
+While we love our friends' and families' children, this is an **adults-only event**.
 
-Attendees are encouraged to wear elevated casual attire, such as collared shirts and cozy cocktail dresses, under and/or over practical winter layers. We ask that you **avoid wearing graphic teeshirts**.
+### For the ceremony
 
-The reception will be held indoors following a break after the ceremony. Attendees are encouraged to remove layers in preparation for the indoor setting.
+Due to the rustic, natural setting of the ceremony location, we strongly recommend **against wearing heels** to the ceremony.
+We also recommend bringing a **warm winter coat** and **boots**; there may be snow on the ground, and ambient temperatures may be below freezing.
 
-We want to emphasize that we care much more about your comfort than your style :)
+### For the reception
 
-While we love our friends' and families' children, this is an adults-only event.
+The reception will be held indoors following a break after the ceremony, and we expect attendees to remove layers in preparation for the indoor setting. Attendees are encouraged to wear elevated casual attire, such as collared shirts and cozy cocktail dresses, under and/or over practical winter layers. We ask that you **avoid wearing graphic teeshirts**.
+
+The wedding party will be wearing traditional and semi-traditional Western wedding attire to the reception;
+see the [bridal party mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64/edit?usp=sharing){: target="_blank" rel="noopener"} for a sense of what the bridal party will be wearing!
 
 ## About the Location
 
-Nederland, CO is a small town where Kieran and Linda have made their home, in the mountains outside of Boulder.
+Nederland, CO is a quirky small town where Kieran and Linda have made their home, in the mountains outside of Boulder.
 They purchased a house just north of Barker Reservoir in September 2025, where they now reside with their 3 cats, 13 chickens, and one soon-to-be puppy.
 
 The ceremony will take place on the horse rescue & ranch where Kieran has been working since September 2026.
