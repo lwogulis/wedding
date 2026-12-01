@@ -58,7 +58,7 @@ We also recommend bringing a **warm winter coat** and **boots**; there may be sn
 The reception will be held indoors following a break after the ceremony, and we expect attendees to remove layers in preparation for the indoor setting. Attendees are encouraged to wear elevated casual attire, such as collared shirts and cozy cocktail dresses, under and/or over practical winter layers. We ask that you **avoid wearing graphic teeshirts**.
 
 The wedding party will be wearing traditional and semi-traditional Western wedding attire to the reception;
-see the [bridal party mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64/edit?usp=sharing){: target="_blank" rel="noopener"} for a sense of what the bridal party will be wearing!
+see the **[bridal party mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64/edit?usp=sharing){: target="_blank" rel="noopener"}** for a sense of what the bridal party will be wearing!
 
 ## About the Location
 
