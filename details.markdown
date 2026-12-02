@@ -53,7 +53,7 @@ While we love our friends' and families' children, this is an **adults-only even
 Due to the rustic, **outdoor** setting of the ceremony location, we strongly recommend **against wearing heels** to the ceremony.
 We also recommend bringing a **warm winter coat** and **boots**.
 
-**A NOTE ON OUTDOOR CEREMONY CONDITIONS**
+**A NOTE ON OUTDOOR CEREMONY CONDITIONS:**
 
 The ceremony is being held outdoors, in March, in Colorado, at ~7,500' above sea level, in the front range of the Rocky Mountains. **It will be cold.** There will likely be snow on the ground. Ambient temperatures may be below freezing, and here in the Rockies it can get **WINDY!** We will have heated tents to block the worst of the elements, but we strongly encourage our guests to dress for the conditions. Doing so will also afford you better opportunities to enjoy the scenic beauty of the ranch.  
 
