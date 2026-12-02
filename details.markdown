@@ -44,23 +44,29 @@ We will recommend a location when the time gets closer.
 
 ## Dress & Vibe
 
-Due to the rustic, natural setting of the ceremony location, we **strongly recommend against wearing heels to the ceremony**.
-We also recommend bringing a warm winter coat and boots; there may be snow on the ground.
+We want to emphasize that we care much more about your comfort than your style :) so, please prioritize being warm for the ceremony above all else.
 
-The wedding party will be wearing traditional and semi-traditional Western wedding attire, with accommodations for the outdoor winter setting.
-See the [bridal party mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64/edit?usp=sharing){: target="_blank" rel="noopener"} for a sense of what the bridal party will be wearing!
+While we love our friends' and families' children, this is an **adults-only event**.
 
-Attendees are encouraged to wear elevated casual attire, such as collared shirts and cozy cocktail dresses, under and/or over practical winter layers. We ask that you **avoid wearing graphic teeshirts**.
+### For the ceremony
 
-The reception will be held indoors following a break after the ceremony. Attendees are encouraged to remove layers in preparation for the indoor setting.
+Due to the rustic, **outdoor** setting of the ceremony location, we strongly recommend **against wearing heels** to the ceremony.
+We also recommend bringing a **warm winter coat** and **boots**.
 
-We want to emphasize that we care much more about your comfort than your style :)
+**A NOTE ON OUTDOOR CEREMONY CONDITIONS**
 
-While we love our friends' and families' children, this is an adults-only event.
+The ceremony is being held outdoors, in March, in Colorado, at ~7,500' above sea level, in the front range of the Rocky Mountains. **It will be cold.** There will likely be snow on the ground. Ambient temperatures may be below freezing, and here in the Rockies it can get **WINDY!** We will have heated tents to block the worst of the elements, but we strongly encourage our guests to dress for the conditions. Doing so will also afford you better opportunities to enjoy the scenic beauty of the ranch.  
+
+### For the reception
+
+ After the ceremony, there will be a break for guests to remove layers or, if you're feeling fancy, do a full wardrobe change in preparation for the indoor setting. Reception attendees are encouraged to wear elevated casual attire such as collared shirts and cozy cocktail dresses. We ask that you **avoid wearing graphic teeshirts**.
+
+The wedding party will be wearing traditional and semi-traditional Western wedding attire to the reception;
+see the **[bridal party mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64/edit?usp=sharing){: target="_blank" rel="noopener"}** for a sense of what the bridal party will be wearing!
 
 ## About the Location
 
-Nederland, CO is a small town where Kieran and Linda have made their home, in the mountains outside of Boulder.
+Nederland, CO is a quirky small town where Kieran and Linda have made their home, in the mountains outside of Boulder.
 They purchased a house just north of Barker Reservoir in September 2025, where they now reside with their 3 cats, 13 chickens, and one soon-to-be puppy.
 
 The ceremony will take place on the horse rescue & ranch where Kieran has been working since September 2026.
