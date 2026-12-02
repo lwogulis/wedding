@@ -50,12 +50,16 @@ While we love our friends' and families' children, this is an **adults-only even
 
 ### For the ceremony
 
-Due to the rustic, natural setting of the ceremony location, we strongly recommend **against wearing heels** to the ceremony.
-We also recommend bringing a **warm winter coat** and **boots**; there may be snow on the ground, and ambient temperatures may be below freezing.
+Due to the rustic, **outdoor** setting of the ceremony location, we strongly recommend **against wearing heels** to the ceremony.
+We also recommend bringing a **warm winter coat** and **boots**.
+
+**A NOTE ON OUTDOOR CEREMONY CONDITIONS**
+
+The ceremony is being held outdoors, in March, in Colorado, at ~7,500' above sea level, in the front range of the Rocky Mountains. **It will be cold.** There will likely be snow on the ground. Ambient temperatures may be below freezing, and here in the Rockies it can get **WINDY!** We will have heated tents to block the worst of the elements, but we strongly encourage our guests to dress for the conditions. Doing so will also afford you better opportunities to enjoy the scenic beauty of the ranch.  
 
 ### For the reception
 
-The reception will be held indoors following a break after the ceremony, and we expect attendees to remove layers in preparation for the indoor setting. Attendees are encouraged to wear elevated casual attire, such as collared shirts and cozy cocktail dresses, under and/or over practical winter layers. We ask that you **avoid wearing graphic teeshirts**.
+ After the ceremony, there will be a break for guests to remove layers or, if you're feeling fancy, do a full wardrobe change in preparation for the indoor setting. Reception attendees are encouraged to wear elevated casual attire such as collared shirts and cozy cocktail dresses. We ask that you **avoid wearing graphic teeshirts**.
 
 The wedding party will be wearing traditional and semi-traditional Western wedding attire to the reception;
 see the **[bridal party mood board](https://docs.google.com/document/d/1MEXytravbchDAYiGeDj6GkjzSLsdlwhFdxCniig8y64/edit?usp=sharing){: target="_blank" rel="noopener"}** for a sense of what the bridal party will be wearing!
